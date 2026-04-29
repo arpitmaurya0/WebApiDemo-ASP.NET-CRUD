@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyData/MyData.csproj" />
+  <Project Path="WebApiDemo/WebApiDemo.csproj" />
+</Solution>
