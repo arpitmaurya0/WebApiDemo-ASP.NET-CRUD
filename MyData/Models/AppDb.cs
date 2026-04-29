@@ -9,9 +9,10 @@ namespace MyData.Models
 {
     public class AppDb : DbContext
     {
-        public AppDb(DbContextOptions<AppDb> options): base(options)
+        public AppDb( DbContextOptions <AppDb> options): base(options)
         { 
         }
+        // Create table 'User' in Db
         public DbSet<Users> Users { get; set; }
     }
 }
